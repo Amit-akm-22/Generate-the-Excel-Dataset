@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Excel temporary lock files
+~$*.xlsx
+~$*.xls
+
+# OS artifacts
+.DS_Store
+Thumbs.db
